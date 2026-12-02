@@ -1,85 +1,42 @@
 {
   "schema_version": "spa-public-scores-v1",
   "run": {
-    "tracking_run_id": "3f0d90ca-298e-4422-adfb-cffb38cda0e3",
-    "trading_date": "20261201",
-    "generated_at": "2026-12-01T05:47:21.366303+00:00",
-    "generated_at_kst": "2026-12-01T14:47:21.366303+09:00",
+    "tracking_run_id": "2ec50f35-573b-4e97-9899-214086e7db2c",
+    "trading_date": "20261202",
+    "generated_at": "2026-12-02T06:04:49.408738+00:00",
+    "generated_at_kst": "2026-12-02T15:04:49.408738+09:00",
     "run_sequence": 1
   },
   "events": {
     "intraday": [
       {
-        "stock_name": "아이로보틱스",
-        "stock_code": "066430",
-        "final_score": 81.4250792491081,
+        "stock_name": "대원전선",
+        "stock_code": "006340",
+        "final_score": 78.9163967617698,
         "components": [
           {
             "name": "intraday_capital_inflow",
             "label": "장중 자금 유입",
-            "status": "available",
-            "evaluation_score": 67.25817027863778
-          },
-          {
-            "name": "intraday_day_strength_breakout",
-            "label": "당일 강도·돌파",
-            "status": "available",
-            "evaluation_score": 85.03661394258934
-          },
-          {
-            "name": "intraday_market_group_leadership",
-            "label": "업종·시장 동시 강세·주도력",
             "status": "available",
             "evaluation_score": 100.0
           },
           {
-            "name": "intraday_quality_confirmation",
-            "label": "장중 흐름 품질",
-            "status": "available",
-            "evaluation_score": 94.35811458133743
-          },
-          {
-            "name": "program_net_quantity_to_session_volume",
-            "label": "거래량 대비 프로그램 순매수",
-            "status": "available",
-            "evaluation_score": 83.64527288040037
-          },
-          {
-            "name": "trend_stability",
-            "label": "추세 안정성",
-            "status": "available",
-            "evaluation_score": 74.86431131592413
-          }
-        ]
-      },
-      {
-        "stock_name": "케이씨에스",
-        "stock_code": "115500",
-        "final_score": 81.8784432440139,
-        "components": [
-          {
-            "name": "intraday_capital_inflow",
-            "label": "장중 자금 유입",
-            "status": "available",
-            "evaluation_score": 71.31408668730651
-          },
-          {
             "name": "intraday_day_strength_breakout",
             "label": "당일 강도·돌파",
             "status": "available",
-            "evaluation_score": 85.30867624910641
+            "evaluation_score": 87.76087056552409
           },
           {
             "name": "intraday_market_group_leadership",
             "label": "업종·시장 동시 강세·주도력",
             "status": "available",
-            "evaluation_score": 83.78676819929551
+            "evaluation_score": 89.88903003874074
           },
           {
             "name": "intraday_quality_confirmation",
             "label": "장중 흐름 품질",
             "status": "available",
-            "evaluation_score": 67.19285902869774
+            "evaluation_score": 80.15369221873812
           },
           {
             "name": "program_net_quantity_to_session_volume",
@@ -91,38 +48,38 @@
             "name": "trend_stability",
             "label": "추세 안정성",
             "status": "available",
-            "evaluation_score": 100.0
+            "evaluation_score": 15.0
           }
         ]
       },
       {
-        "stock_name": "비나텍",
-        "stock_code": "126340",
-        "final_score": 86.12685633886083,
+        "stock_name": "선도전기",
+        "stock_code": "007610",
+        "final_score": 75.95674302097967,
         "components": [
           {
             "name": "intraday_capital_inflow",
             "label": "장중 자금 유입",
             "status": "available",
-            "evaluation_score": 82.01764705882353
+            "evaluation_score": 69.99361556064075
           },
           {
             "name": "intraday_day_strength_breakout",
             "label": "당일 강도·돌파",
             "status": "available",
-            "evaluation_score": 90.93028243589228
+            "evaluation_score": 87.97619047619048
           },
           {
             "name": "intraday_market_group_leadership",
             "label": "업종·시장 동시 강세·주도력",
             "status": "available",
-            "evaluation_score": 99.51030266028937
+            "evaluation_score": 90.37093525479696
           },
           {
             "name": "intraday_quality_confirmation",
             "label": "장중 흐름 품질",
             "status": "available",
-            "evaluation_score": 67.89472638620673
+            "evaluation_score": 95.81741787624142
           },
           {
             "name": "program_net_quantity_to_session_volume",
@@ -134,38 +91,81 @@
             "name": "trend_stability",
             "label": "추세 안정성",
             "status": "available",
-            "evaluation_score": 85.0
+            "evaluation_score": 35.0
           }
         ]
       },
       {
-        "stock_name": "대성하이텍",
-        "stock_code": "129920",
-        "final_score": 78.39170487223076,
+        "stock_name": "KBI메탈",
+        "stock_code": "024840",
+        "final_score": 81.57121550655066,
         "components": [
           {
             "name": "intraday_capital_inflow",
             "label": "장중 자금 유입",
             "status": "available",
-            "evaluation_score": 69.19431269349846
+            "evaluation_score": 73.27833482642777
           },
           {
             "name": "intraday_day_strength_breakout",
             "label": "당일 강도·돌파",
             "status": "available",
-            "evaluation_score": 88.8917269570936
+            "evaluation_score": 79.29457199546484
           },
           {
             "name": "intraday_market_group_leadership",
             "label": "업종·시장 동시 강세·주도력",
             "status": "available",
-            "evaluation_score": 79.04095261909802
+            "evaluation_score": 100.0
           },
           {
             "name": "intraday_quality_confirmation",
             "label": "장중 흐름 품질",
             "status": "available",
-            "evaluation_score": 31.57341758352049
+            "evaluation_score": 100.0
+          },
+          {
+            "name": "program_net_quantity_to_session_volume",
+            "label": "거래량 대비 프로그램 순매수",
+            "status": "available",
+            "evaluation_score": 39.766902048864736
+          },
+          {
+            "name": "trend_stability",
+            "label": "추세 안정성",
+            "status": "available",
+            "evaluation_score": 90.06790999391859
+          }
+        ]
+      },
+      {
+        "stock_name": "비츠로테크",
+        "stock_code": "042370",
+        "final_score": 77.14659686967839,
+        "components": [
+          {
+            "name": "intraday_capital_inflow",
+            "label": "장중 자금 유입",
+            "status": "available",
+            "evaluation_score": 76.24499216125422
+          },
+          {
+            "name": "intraday_day_strength_breakout",
+            "label": "당일 강도·돌파",
+            "status": "available",
+            "evaluation_score": 85.93195623599115
+          },
+          {
+            "name": "intraday_market_group_leadership",
+            "label": "업종·시장 동시 강세·주도력",
+            "status": "available",
+            "evaluation_score": 100.0
+          },
+          {
+            "name": "intraday_quality_confirmation",
+            "label": "장중 흐름 품질",
+            "status": "available",
+            "evaluation_score": 71.90224879497474
           },
           {
             "name": "program_net_quantity_to_session_volume",
@@ -177,90 +177,90 @@
             "name": "trend_stability",
             "label": "추세 안정성",
             "status": "available",
-            "evaluation_score": 100.0
+            "evaluation_score": 46.41072949191035
           }
         ]
       },
       {
-        "stock_name": "아이씨티케이",
-        "stock_code": "456010",
-        "final_score": 90.981831581923,
+        "stock_name": "애니플러스",
+        "stock_code": "310200",
+        "final_score": 76.76978805343435,
         "components": [
           {
             "name": "intraday_capital_inflow",
             "label": "장중 자금 유입",
             "status": "available",
-            "evaluation_score": 92.4463560371517
+            "evaluation_score": 51.57395970361416
           },
           {
             "name": "intraday_day_strength_breakout",
             "label": "당일 강도·돌파",
             "status": "available",
-            "evaluation_score": 85.94110415081083
+            "evaluation_score": 95.00562606895309
           },
           {
             "name": "intraday_market_group_leadership",
             "label": "업종·시장 동시 강세·주도력",
             "status": "available",
-            "evaluation_score": 99.58723792152986
+            "evaluation_score": 100.0
           },
           {
             "name": "intraday_quality_confirmation",
             "label": "장중 흐름 품질",
             "status": "available",
-            "evaluation_score": 78.32132327698295
+            "evaluation_score": 88.41079652900137
           },
           {
             "name": "program_net_quantity_to_session_volume",
             "label": "거래량 대비 프로그램 순매수",
             "status": "available",
-            "evaluation_score": 100.0
+            "evaluation_score": 25.664987009941903
           },
           {
             "name": "trend_stability",
             "label": "추세 안정성",
             "status": "available",
-            "evaluation_score": 100.0
+            "evaluation_score": 70.0
           }
         ]
       }
     ],
     "week": [
       {
-        "stock_name": "대한광통신",
-        "stock_code": "010170",
-        "final_score": 67.01080119983305,
+        "stock_name": "SFA반도체",
+        "stock_code": "036540",
+        "final_score": 66.25073008282388,
         "components": [
           {
             "name": "trend_stability",
             "label": "추세 안정성",
             "status": "available",
-            "evaluation_score": 99.7846858155504
+            "evaluation_score": 99.49700598802389
           },
           {
             "name": "week_supply_quality",
             "label": "스윙 외국인·기관 종합수급",
             "status": "available",
-            "evaluation_score": 64.18294765907284
+            "evaluation_score": 62.95924094297642
           },
           {
             "name": "week_trend_structure",
             "label": "스윙 추세전환 구조",
             "status": "available",
-            "evaluation_score": 52.03583561332087
+            "evaluation_score": 58.49919500413607
           },
           {
             "name": "week_liquidity_confirmation",
             "label": "스윙 거래대금 집중",
             "status": "available",
-            "evaluation_score": 37.06672017390952
+            "evaluation_score": 29.07008501348283
           }
         ]
       },
       {
         "stock_name": "안랩",
         "stock_code": "053800",
-        "final_score": 83.22558591601664,
+        "final_score": 85.62315861797673,
         "components": [
           {
             "name": "trend_stability",
@@ -272,26 +272,57 @@
             "name": "week_supply_quality",
             "label": "스윙 외국인·기관 종합수급",
             "status": "available",
-            "evaluation_score": 96.3649798733122
+            "evaluation_score": 91.287340320792
           },
           {
             "name": "week_trend_structure",
             "label": "스윙 추세전환 구조",
             "status": "available",
-            "evaluation_score": 66.58045977011493
+            "evaluation_score": 69.18478260869566
           },
           {
             "name": "week_liquidity_confirmation",
             "label": "스윙 거래대금 집중",
             "status": "available",
-            "evaluation_score": 55.00000000000001
+            "evaluation_score": 72.0
           }
         ]
       },
       {
-        "stock_name": "지니언스",
-        "stock_code": "263860",
-        "final_score": 68.325,
+        "stock_name": "셀트리온",
+        "stock_code": "068270",
+        "final_score": 67.61102694578857,
+        "components": [
+          {
+            "name": "trend_stability",
+            "label": "추세 안정성",
+            "status": "available",
+            "evaluation_score": 85.51662024624511
+          },
+          {
+            "name": "week_supply_quality",
+            "label": "스윙 외국인·기관 종합수급",
+            "status": "available",
+            "evaluation_score": 66.93473900734391
+          },
+          {
+            "name": "week_trend_structure",
+            "label": "스윙 추세전환 구조",
+            "status": "available",
+            "evaluation_score": 62.378095848559276
+          },
+          {
+            "name": "week_liquidity_confirmation",
+            "label": "스윙 거래대금 집중",
+            "status": "available",
+            "evaluation_score": 47.0
+          }
+        ]
+      },
+      {
+        "stock_name": "드림시큐리티",
+        "stock_code": "203650",
+        "final_score": 68.84685392343958,
         "components": [
           {
             "name": "trend_stability",
@@ -303,57 +334,26 @@
             "name": "week_supply_quality",
             "label": "스윙 외국인·기관 종합수급",
             "status": "available",
-            "evaluation_score": 39.75
+            "evaluation_score": 62.546603749472986
           },
           {
             "name": "week_trend_structure",
             "label": "스윙 추세전환 구조",
             "status": "available",
-            "evaluation_score": 70.0
+            "evaluation_score": 84.22837669441
           },
           {
             "name": "week_liquidity_confirmation",
             "label": "스윙 거래대금 집중",
             "status": "available",
-            "evaluation_score": 62.0
+            "evaluation_score": 16.185987298578436
           }
         ]
       },
       {
-        "stock_name": "루닛",
-        "stock_code": "328130",
-        "final_score": 65.9156548107048,
-        "components": [
-          {
-            "name": "trend_stability",
-            "label": "추세 안정성",
-            "status": "available",
-            "evaluation_score": 78.0
-          },
-          {
-            "name": "week_supply_quality",
-            "label": "스윙 외국인·기관 종합수급",
-            "status": "available",
-            "evaluation_score": 59.25224101758477
-          },
-          {
-            "name": "week_trend_structure",
-            "label": "스윙 추세전환 구조",
-            "status": "available",
-            "evaluation_score": 68.80902192242833
-          },
-          {
-            "name": "week_liquidity_confirmation",
-            "label": "스윙 거래대금 집중",
-            "status": "available",
-            "evaluation_score": 54.890890604718464
-          }
-        ]
-      },
-      {
-        "stock_name": "아이씨티케이",
-        "stock_code": "456010",
-        "final_score": 80.32917759179585,
+        "stock_name": "엑스게이트",
+        "stock_code": "356680",
+        "final_score": 71.86581442342815,
         "components": [
           {
             "name": "trend_stability",
@@ -365,19 +365,19 @@
             "name": "week_supply_quality",
             "label": "스윙 외국인·기관 종합수급",
             "status": "available",
-            "evaluation_score": 62.69000266629566
+            "evaluation_score": 42.99999999999999
           },
           {
             "name": "week_trend_structure",
             "label": "스윙 추세전환 구조",
             "status": "available",
-            "evaluation_score": 78.43851208245418
+            "evaluation_score": 80.00073733168188
           },
           {
             "name": "week_liquidity_confirmation",
             "label": "스윙 거래대금 집중",
             "status": "available",
-            "evaluation_score": 79.17237187708159
+            "evaluation_score": 64.82833478545885
           }
         ]
       }

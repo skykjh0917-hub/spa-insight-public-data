@@ -1,6 +1,14 @@
 {
   "days": [
     {
+      "trading_date": "20261230",
+      "generated_at_kst": "2026-12-30T14:49:51.955500+09:00",
+      "run_sequence": 1,
+      "path": "archive/20261230.json",
+      "intraday_count": 5,
+      "swing_count": 5
+    },
+    {
       "trading_date": "20261228",
       "generated_at_kst": "2026-12-28T14:46:34.271273+09:00",
       "run_sequence": 1,
